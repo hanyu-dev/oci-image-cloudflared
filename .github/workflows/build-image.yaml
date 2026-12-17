@@ -13,8 +13,8 @@ env:
   IMAGE_REGISTRY_PASSWORD: ${{ secrets.GITHUB_TOKEN }}
   IMAGE_BUILD_TARGET_GOARCHS: amd64,arm64,loong64
   # See https://github.com/cloudflare/cloudflared/releases
-  IMAGE_CLOUDFLARED_VERSION: 2026.11.2
-  IMAGE_CLOUDFLARED_COMMIT: dc57315806d5faa8715f728fd37b5302c81c467b
+  IMAGE_CLOUDFLARED_VERSION: 2026.12.1
+  IMAGE_CLOUDFLARED_COMMIT: 95a2e917c062e198555acd6c3f541636cbf0010a
   IMAGE_BUILD_REVISION: 0
   # See https://quay.io/repository/buildah/stable?tab=tags
   IMAGE_BUILDAH_VERSION: 1.46.1-immutable
