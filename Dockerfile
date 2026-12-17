@@ -1,12 +1,12 @@
-ARG IMAGE_GOLANG_VERSION=1.27.4-alpine3.24
-ARG IMAGE_GOLANG_DIGEST=70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280
+ARG IMAGE_GOLANG_VERSION=1.27.5-alpine3.25
+ARG IMAGE_GOLANG_DIGEST=5f45016684b61f62471a0fb44e9f5db16a4583df2cd2897c8e601123415c124d
 
 FROM docker.io/library/golang:${IMAGE_GOLANG_VERSION}@sha256:${IMAGE_GOLANG_DIGEST} AS builder
 
 RUN set -e && \
     apk add --no-cache \
     ca-certificates=20261020-r0 \
-    git=2.54.1-r0
+    git=2.56.1-r0
 
 RUN set -e && \
     rm -rf /var/lib/apk/tmp/* /var/cache/apk/* /var/log/apk.log
